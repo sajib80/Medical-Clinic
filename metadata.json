@@ -1,0 +1,6 @@
+{
+  "name": "CarePulse Health - Medical Clinic Platform",
+  "description": "Full-stack medical clinic platform with appointment booking, doctor profiles, patient and admin dashboards, AI symptom guidance, and open health data integrations.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@layer base {
+  html.dark {
+    color-scheme: dark;
+    background-color: #020617;
+    color: #f8fafc;
+  }
+}
